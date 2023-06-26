@@ -1,4 +1,4 @@
-### Requirements ###
+### Requisitos ###
 
 Para instalar o PagBank WooCommerce, você precisa:
 
@@ -8,7 +8,7 @@ Para instalar o PagBank WooCommerce, você precisa:
 * Conta no PagBank ([cadastre-se](https://cadastro.pagseguro.uol.com.br/))
 * [Brazilian Market on WooCommerce](https://br.wordpress.org/plugins/woocommerce-extra-checkout-fields-for-brazil/) instalado e ativado
 
-### Instructions ###
+### Instruções ###
 
 1. Faça login na administração do WordPress.
 2. Vá em **Plugins > Adicionar novo**.
@@ -16,7 +16,7 @@ Para instalar o PagBank WooCommerce, você precisa:
 4. Clique em **Instalar agora** e aguarde até que o plugin esteja instalado.
 5. Você pode ativar o plugin imediatamente clicando em **Ativar** na página de sucesso. Se você quiser ativá-lo mais tarde, poderá fazê-lo através de **Plugins > Plugins instalados**.
 
-### Setup and Configuration ###
+### Configuração ###
 
 Siga os passos abaixo para conectar o plugin à sua conta PagBank:
 
