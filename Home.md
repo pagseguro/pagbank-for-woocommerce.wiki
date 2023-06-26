@@ -6,10 +6,10 @@ Ele é o ****pioneiro** e líder no mercado brasileiro** de meios de pagamento o
 
 Para apoiá-lo no uso do nosso módulo, separamos as configurações em tópicos:
 
-[Instalação](https://github.com/pagseguro/pagbank-woocommerce/wiki/01---Instala%C3%A7%C3%A3o)
-[Requisitos](https://github.com/pagseguro/pagbank-woocommercewiki/02---Requisitos)
-[Instruções](https://github.com/pagseguro/pagbank-woocommerce/wiki/03---Instru%C3%A7%C3%B5es)
-[Configuração](https://github.com/pagseguro/pagbank-woocommerce/wiki/04---Configura%C3%A7%C3%A3o)
+* [Instalação](https://github.com/pagseguro/pagbank-woocommerce/wiki/01---Instala%C3%A7%C3%A3o)
+* [Requisitos](https://github.com/pagseguro/pagbank-woocommercewiki/02---Requisitos)
+* [Instruções](https://github.com/pagseguro/pagbank-woocommerce/wiki/03---Instru%C3%A7%C3%B5es)
+* [Configuração](https://github.com/pagseguro/pagbank-woocommerce/wiki/04---Configura%C3%A7%C3%A3o)
 
 ## Recursos
 
