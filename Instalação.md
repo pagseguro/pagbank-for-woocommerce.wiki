@@ -1,3 +1,9 @@
+Confira o vídeo tutorial de instalação do nosso plugin:
+
+https://github.com/pagseguro/pagbank-for-woocommerce/assets/5036316/299d392c-3bab-4489-8980-2852309eae30
+
+Você poderá acessar as [releases aqui](https://github.com/pagseguro/pagbank-for-woocommerce/releases/).
+
 ### Requisitos ###
 
 Para instalar o PagBank WooCommerce, você precisa:
@@ -12,7 +18,7 @@ Para instalar o PagBank WooCommerce, você precisa:
 
 1. Faça login na administração do WordPress.
 2. Vá em **Plugins > Adicionar novo**.
-3. Procure pelo plugin **pagbank-woocommerce**.
+3. Procure pelo plugin **pagbank-for-woocommerce**.
 4. Clique em **Instalar agora** e aguarde até que o plugin esteja instalado.
 5. Você pode ativar o plugin imediatamente clicando em **Ativar** na página de sucesso. Se você quiser ativá-lo mais tarde, poderá fazê-lo através de **Plugins > Plugins instalados**.
 
